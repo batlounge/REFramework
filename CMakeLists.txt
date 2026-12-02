@@ -147,12 +147,12 @@ FetchContent_Declare(bddisasm
 )
 FetchContent_MakeAvailable(bddisasm)
 
-message(STATUS "Fetching kananlib (2fa8346776be7117e9530ba88d3a6e474e18c0f6)...")
+message(STATUS "Fetching kananlib (patched fork, skips steamclient64 spoof)...")
 FetchContent_Declare(kananlib
 	GIT_REPOSITORY
-		"https://github.com/cursey/kananlib"
+		"https://github.com/batlounge/kananlib"
 	GIT_TAG
-		2fa8346776be7117e9530ba88d3a6e474e18c0f6
+		main
 )
 FetchContent_MakeAvailable(kananlib)
 
